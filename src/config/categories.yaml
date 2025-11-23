@@ -1,0 +1,627 @@
+# Transaction Category Taxonomy
+# This file defines all supported transaction categories
+# Can be modified without code changes
+
+categories:
+  - id: dining
+    name: Dining & Food
+    keywords:
+      - restaurant
+      - cafe
+      - starbucks
+      - mcdonalds
+      - pizza
+      - food
+      - coffee
+      - dining
+      - burger
+      - subway
+      - zomato
+      - swiggy
+      - dominos
+      - bistro
+      - eatery
+      - diner
+      - cuisine
+      - takeout
+      - delivery
+      - lunch
+      - dinner
+      - breakfast
+      - brunch
+      - bakery
+      - catering
+    description: Food and dining expenses
+    
+  - id: shopping
+    name: Shopping & Retail
+    keywords:
+      - amazon
+      - walmart
+      - target
+      - shop
+      - retail
+      - store
+      - mall
+      - online
+      - ebay
+      - alibaba
+      - flipkart
+      - myntra
+      - ajio
+      - nykaa
+      - meesho
+      - snapdeal
+      - reliance retail
+      - dmart
+      - big bazaar
+      - shoppers stop
+      - lifestyle
+      - pantaloons
+      - westside
+      - croma
+      - purchase
+      - buy
+      - order
+      - marketplace
+    description: General shopping and retail purchases
+    
+  - id: fuel
+    name: Fuel & Transportation
+    keywords:
+      - shell
+      - bp
+      - exxon
+      - gas
+      - fuel
+      - petrol
+      - diesel
+      - chevron
+      - station
+      - indian oil
+      - iocl
+      - bpcl
+      - hpcl
+      - reliance petroleum
+      - essar
+      - petroleum
+      - filling station
+      - gasoline
+      - cng
+      - charging station
+      - ev charging
+    description: Fuel and gas station expenses
+    
+  - id: groceries
+    name: Groceries
+    keywords:
+      - grocery
+      - supermarket
+      - whole foods
+      - safeway
+      - kroger
+      - trader
+      - market
+      - fresh
+      - bigbasket
+      - grofers
+      - jiomart
+      - dmart
+      - nature's basket
+      - spencer's
+      - reliance fresh
+      - more
+      - nilgiris
+      - food bazaar
+      - organic
+      - farmers market
+      - produce
+      - vegetables
+      - fruits
+      - meat
+      - dairy
+      - bakery
+    description: Grocery shopping
+    
+  - id: utilities
+    name: Utilities
+    keywords:
+      - electric
+      - water
+      - gas bill
+      - utility
+      - power
+      - energy
+      - internet
+      - broadband
+      - wifi
+      - jio
+      - airtel
+      - vi
+      - vodafone idea
+      - bsnl
+      - mtnl
+      - tata communications
+      - act fibernet
+      - hathway
+      - cable
+      - dish tv
+      - tata sky
+      - tata play
+      - phone bill
+      - mobile bill
+      - telecom
+      - electricity
+      - sewage
+      - garbage
+      - waste
+    description: Utility bills and services
+    
+  - id: entertainment
+    name: Entertainment
+    keywords:
+      - netflix
+      - spotify
+      - movie
+      - cinema
+      - theatre
+      - gaming
+      - steam
+      - xbox
+      - playstation
+      - concert
+      - disney+
+      - hotstar
+      - amazon prime
+      - zee5
+      - sony liv
+      - voot
+      - jiocinema
+      - bookmyshow
+      - pvr
+      - inox
+      - carnival cinemas
+      - event
+      - festival
+      - performance
+      - show
+      - ticket
+      - streaming
+      - subscription
+      - amusement park
+      - theme park
+    description: Entertainment and leisure
+    
+  - id: transportation
+    name: Transportation
+    keywords:
+      - uber
+      - lyft
+      - taxi
+      - metro
+      - bus
+      - train
+      - transit
+      - parking
+      - toll
+      - ola
+      - rapido
+      - meru
+      - irctc
+      - railway
+      - metro rail
+      - auto rickshaw
+      - rickshaw
+      - cab
+      - subway
+      - transport
+      - ride
+      - rental
+      - commute
+      - ferry
+      - boat
+      - cruise
+      - bike rental
+      - scooter rental
+    description: Transportation services
+    
+  - id: healthcare
+    name: Healthcare
+    keywords:
+      - pharmacy
+      - hospital
+      - doctor
+      - medical
+      - clinic
+      - health
+      - cvs
+      - walgreens
+      - medicine
+      - apollo
+      - fortis
+      - max healthcare
+      - medanta
+      - manipal
+      - aiims
+      - tata memorial
+      - dental
+      - dentist
+      - optometrist
+      - vision
+      - eyecare
+      - therapy
+      - physician
+      - specialist
+      - surgeon
+      - laboratory
+      - diagnostic
+      - pathology
+      - radiology
+      - mri
+      - ct scan
+      - x-ray
+      - physiotherapy
+      - rehabilitation
+      - wellness
+      - fitness
+      - gym
+      - yoga
+    description: Healthcare and medical expenses
+    
+  - id: travel
+    name: Travel
+    keywords:
+      - hotel
+      - airbnb
+      - flight
+      - airline
+      - booking
+      - expedia
+      - travel
+      - airport
+      - resort
+      - makemytrip
+      - yatra
+      - cleartrip
+      - easemytrip
+      - goibibo
+      - oyo
+      - treebo
+      - fabhotels
+      - taj hotels
+      - oberoi
+      - itc hotels
+      - leela
+      - indigo
+      - air india
+      - spicejet
+      - vistara
+      - go first
+      - airasia
+      - delta
+      - united
+      - american airlines
+      - emirates
+      - qatar airways
+      - vacation
+      - tour
+      - trip
+      - cruise
+      - lodging
+      - accommodation
+      - holiday
+      - tourism
+      - sightseeing
+      - car rental
+      - passport
+      - visa
+    description: Travel and accommodation
+    
+  - id: education
+    name: Education
+    keywords:
+      - school
+      - college
+      - university
+      - course
+      - tuition
+      - education
+      - learning
+      - udemy
+      - coursera
+      - byjus
+      - unacademy
+      - vedantu
+      - upgrad
+      - simplilearn
+      - great learning
+      - aakash
+      - fiitjee
+      - allen
+      - resonance
+      - academy
+      - institute
+      - degree
+      - class
+      - training
+      - workshop
+      - seminar
+      - lecture
+      - tutorial
+      - exam
+      - test
+      - certification
+      - books
+      - textbook
+      - stationery
+      - supplies
+    description: Education and learning
+    
+  - id: banking
+    name: Banking & Finance
+    keywords:
+      - bank
+      - atm
+      - finance
+      - credit union
+      - loan
+      - mortgage
+      - deposit
+      - withdrawal
+      - transaction
+      - financial
+      - sbi
+      - hdfc bank
+      - icici bank
+      - axis bank
+      - kotak
+      - pnb
+      - bank of baroda
+      - canara bank
+      - union bank
+      - idbi
+      - yes bank
+      - indusind
+      - federal bank
+      - rbl
+      - jpmorgan
+      - citi
+      - hsbc
+      - standard chartered
+      - american express
+      - mastercard
+      - visa
+      - rupay
+      - paytm
+      - phonepe
+      - google pay
+      - amazon pay
+      - investment
+      - mutual fund
+      - stock
+      - bond
+      - demat
+      - zerodha
+      - groww
+      - upstox
+      - angel broking
+    description: Banking and financial services
+    
+  - id: insurance
+    name: Insurance
+    keywords:
+      - insurance
+      - premium
+      - policy
+      - coverage
+      - claim
+      - protection
+      - assurance
+      - lic
+      - hdfc life
+      - icici prudential
+      - sbi life
+      - max life
+      - bajaj allianz
+      - aditya birla
+      - tata aia
+      - health insurance
+      - car insurance
+      - bike insurance
+      - vehicle insurance
+      - home insurance
+      - property insurance
+      - travel insurance
+      - term insurance
+      - life insurance
+      - medical insurance
+    description: Insurance payments
+    
+  - id: subscription
+    name: Subscriptions
+    keywords:
+      - subscription
+      - membership
+      - recurring
+      - monthly
+      - annual
+      - netflix
+      - amazon prime
+      - hotstar
+      - zee5
+      - sony liv
+      - voot
+      - spotify
+      - gaana
+      - jiosaavn
+      - wynk
+      - apple music
+      - youtube premium
+      - newspaper
+      - magazine
+      - digital subscription
+      - cloud storage
+      - software
+      - app subscription
+      - gym membership
+      - club membership
+    description: Recurring subscriptions
+    
+  - id: automotive
+    name: Automotive
+    keywords:
+      - auto
+      - car
+      - vehicle
+      - repair
+      - service
+      - parts
+      - tire
+      - dealer
+      - mechanic
+      - maruti suzuki
+      - tata motors
+      - mahindra
+      - hyundai
+      - kia
+      - toyota
+      - honda
+      - mg motor
+      - skoda
+      - volkswagen
+      - renault
+      - nissan
+      - jeep
+      - mercedes
+      - bmw
+      - audi
+      - jaguar
+      - land rover
+      - volvo
+      - lexus
+      - hero motocorp
+      - bajaj auto
+      - tvs motor
+      - royal enfield
+      - honda motorcycle
+      - yamaha
+      - suzuki motorcycle
+      - car wash
+      - oil change
+      - maintenance
+      - registration
+      - license
+      - dmv
+      - rto
+    description: Automotive expenses
+    
+  - id: realestate
+    name: Real Estate
+    keywords:
+      - rent
+      - lease
+      - property
+      - apartment
+      - housing
+      - real estate
+      - home
+      - mortgage
+      - dlf
+      - godrej properties
+      - prestige
+      - oberoi realty
+      - brigade
+      - sobha
+      - mahindra lifespace
+      - puravankara
+      - lodha
+      - hiranandani
+      - raheja
+      - shapoorji pallonji
+      - tata housing
+      - unitech
+      - omaxe
+      - ansal
+      - parsvnath
+      - nbcc
+      - maintenance
+      - society
+      - association
+      - hoa
+      - security deposit
+      - broker
+      - agent
+      - commission
+      - property tax
+    description: Real estate and housing expenses
+    
+  - id: tech
+    name: Technology
+    keywords:
+      - tech
+      - technology
+      - software
+      - hardware
+      - computer
+      - laptop
+      - desktop
+      - tablet
+      - smartphone
+      - gadget
+      - electronics
+      - digital
+      - device
+      - app
+      - application
+      - website
+      - online service
+      - cloud
+      - data
+      - internet
+      - web
+      - programming
+      - development
+      - coding
+      - it
+      - information technology
+      - artificial intelligence
+      - ai
+      - machine learning
+      - ml
+      - blockchain
+      - crypto
+      - cybersecurity
+      - security
+      - network
+      - server
+      - database
+      - storage
+      - backup
+      - recovery
+      - saas
+      - software as a service
+      - paas
+      - platform as a service
+      - iaas
+      - infrastructure as a service
+    description: Technology and IT expenses
+    
+  - id: other
+    name: Other
+    keywords:
+      - misc
+      - other
+      - unknown
+      - general
+      - miscellaneous
+      - various
+      - sundry
+      - diverse
+    description: Uncategorized transactions
+
+# Model Configuration
+model_config:
+  confidence_threshold: 0.70
+  low_confidence_threshold: 0.50
+  max_sequence_length: 128
+  batch_size: 32
